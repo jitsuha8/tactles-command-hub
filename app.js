@@ -1,0 +1,8 @@
+const dateEl=document.getElementById("date"),dayEl=document.getElementById("day");
+const now=new Date();dateEl.textContent=`${now.getMonth()+1}/${now.getDate()}`;
+dayEl.textContent=["SUN","MON","TUE","WED","THU","FRI","SAT"][now.getDay()];
+const dialog=document.getElementById("notice"),noticeText=document.getElementById("noticeText");
+document.querySelectorAll("[data-placeholder]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();noticeText.textContent=`「${el.dataset.placeholder}」のリンクは、あとから設定できるようにしてあるよ。`;dialog.showModal()}));
+document.getElementById("closeNotice").addEventListener("click",()=>dialog.close());
+document.getElementById("settingsBtn").addEventListener("click",()=>{noticeText.textContent="設定やリンクの追加は、Webアプリの設定ファイルから変更できる構成にしてあります。";dialog.showModal()});
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}

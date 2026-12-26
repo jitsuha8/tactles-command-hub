@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#030914">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="COMMAND HUB">
+  <meta name="description" content="TACTLE'S COMMAND HUB">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>TACTLE'S COMMAND HUB</title>
+</head>
+<body>
+  <main class="hub">
+    <header class="top">
+      <div class="identity">
+        <div class="avatar">T</div>
+        <div><strong>タックル 👑</strong><small>Tackle's Command Center</small></div>
+      </div>
+      <div class="top-right"><div class="date"><b id="date">12/27</b><span id="day">SUN</span></div><button class="settings" id="settingsBtn" aria-label="設定">⚙</button></div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-earth"></div>
+      <div class="hero-copy"><span>TACTLE'S</span><h1>COMMAND <em>HUB</em></h1><p>知っているようで、知らなかった。</p></div>
+    </section>
+
+    <section class="welcome">
+      <span class="redbar"></span><span class="megaphone">◀</span>
+      <div class="welcome-copy"><strong>おはよう、タックル。</strong><small>今日もやることを、ひとつずつ。</small></div>
+      <div class="today-count"><span>▦ 今日の予定</span><b>3件</b></div>
+    </section>
+
+    <div class="section-heading"><h2><i></i>PROJECTS</h2><span>すべて見る ›</span></div>
+    <section class="projects" aria-label="プロジェクト">
+      <a class="tile" href="https://chatgpt.com/share/6b303088-90a4-83ee-ae73-3fe62956f07d?ogimg=plain" target="_blank" rel="noopener"><img src="assets/jitsuha_official.png" alt="ジツハ。公式ロゴ"><b>ジツハ。</b><small>YouTube運営</small></a>
+      <a class="tile" href="https://chatgpt.com/share/6b3035a5-3f90-83ee-8397-5f02c4e708ac?ogimg=plain" target="_blank" rel="noopener"><img src="assets/uma_lab_official.webp" alt="UMA LAB公式ロゴ"><b>UMA LAB</b><small>競馬研究</small></a>
+      <a class="tile" href="https://chatgpt.com/share/6b3035ee-1cfc-83ee-980d-965f8c41cbf8?ogimg=plain" target="_blank" rel="noopener"><img src="assets/side_business.webp" alt="副業研究室"><b>副業研究室</b><small>note・収益化</small></a>
+      <a class="tile placeholder" href="#" data-placeholder="アイデア帳"><img src="assets/ideas.webp" alt=""><b>アイデア帳</b><small>企画・ネタ</small></a>
+    </section>
+
+    <section class="tools" aria-label="ツール">
+      <a class="tile" href="#" data-placeholder="資料保管庫"><img src="assets/archive.webp" alt=""><b>資料保管庫</b><small>各種データ</small></a>
+      <a class="tile" href="#" data-placeholder="スケジュール"><img src="assets/schedule.webp" alt=""><b>スケジュール</b><small>予定・タスク</small></a>
+      <a class="tile" href="#" data-placeholder="ルール管理"><img src="assets/rules.webp" alt=""><b>ルール管理</b><small>未承認ルール</small></a>
+      <a class="tile" href="#" data-placeholder="収益管理"><img src="assets/revenue.webp" alt=""><b>収益管理</b><small>支出・収入</small></a>
+    </section>
+
+    <section class="today-panel">
+      <div class="today-list">
+        <h2><i></i>TODAY</h2>
+        <label><input type="checkbox" checked>未承認ルールの確認</label>
+        <label><input type="checkbox" checked>費用管理表の更新</label>
+        <label><input type="checkbox">競馬予想の最終チェック</label>
+        <label><input type="checkbox">ジツハ。動画の構成確認</label>
+      </div>
+      <div class="motto"><strong>夢は、計画から始まる。</strong></div>
+    </section>
+    <footer>DREAM <span>×</span> PLAN <span>×</span> ACTION</footer>
+  </main>
+  <dialog id="notice"><p id="noticeText"></p><button id="closeNotice">閉じる</button></dialog>
+  <script src="app.js"></script>
+</body>
+</html>

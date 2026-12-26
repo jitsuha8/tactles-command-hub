@@ -1,0 +1,15 @@
+{
+  "name": "TACTLE'S COMMAND HUB",
+  "short_name": "COMMAND HUB",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020712",
+  "theme_color": "#030914",
+  "icons": [
+    {
+      "src": "assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
